@@ -89,14 +89,14 @@ In lieu of using Sublime's syntax specific settings, I use an `.editorconfig` fi
 * EditorConfig: *required* Syntax specific editing settings
 * Emmet: *convenient* zen html shortcuts (you can expand `.container>ul>li*5` to html)
 * Git: *convenient* useful to git blame the current file
-* Jedi: *convenient* Lets you jump around code faster and gives better autocomplete.
+* Jedi: *convenient* Lets you jump around Python code faster and gives better autocomplete.
 * Modific: *very useful* shows which lines have changed since the last commit
 * [GitGutter](https://github.com/jisaacks/GitGutter): *very useful* similar to Modific
 * Pretty JSON: *convenient* re-indent json
 * PythonTestRunner: *convenient* a pain to add to your project settings,
-  but makes it *very* easy to run the test under your cursor (a huge time saver).
-* SublimeLinter: *very useful* to get chris/noah/travis to not complain about your whitespace
-* Tag: *useful* help lint html (mismatched tags) and re-indent html
+  but makes it *very* easy to run the test under your cursor (a huge time saver). Doesn't seem to be maintained.
+* SublimeLinter: *very useful* to get linters to not complain about your whitespace
+* Tag: *useful* help lint html (mismatched tags) and for re-indenting html
 * [VintageEX]: *convenient* If you use vim mode, you should get this too
 * [Wrap Plus]: *convenient* Smarter line wrapping (especially useful for pep8 multiline docstrings)
 
