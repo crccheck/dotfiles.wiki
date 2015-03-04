@@ -1,4 +1,4 @@
-## Editor configuration for developing at The Texas Tribune
+## Editor configuration
 
 It is assumed you already have [Package Control](https://github.com/wbond/sublime_package_control) installed.
 
@@ -42,6 +42,12 @@ Explanation:
 
 It is also strongly suggested to turn off word wrapping too. You can still wrap lines using the "wrap lines" command or with [Wrap Plus]. This is because many other development tools do not wrap lines.
 
+
+Syntax specific settings
+------------------------
+In lieu of using Sublime's syntax specific settings, I use an `.editorconfig` file: https://github.com/texastribune/styleguides/blob/gh-pages/.editorconfig
+
+
 ## Tips for navigating code
 
 * Vintage Mode unlocks most VI commands
@@ -80,6 +86,7 @@ It is also strongly suggested to turn off word wrapping too. You can still wrap 
 ## Useful packages
 
 * Djaneiro: *very useful* Django HTML Templates syntax highlighting
+* EditorConfig: *required* Syntax specific editing settings
 * Emmet: *convenient* zen html shortcuts (you can expand `.container>ul>li*5` to html)
 * Git: *convenient* useful to git blame the current file
 * Jedi: *convenient* Lets you jump around code faster and gives better autocomplete.
